@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Painel Matheus</title>
+
+<style>
+body{
+    margin:0;
+    background:#111;
+    font-family:Arial;
+}
+
+#painel{
+    position:fixed;
+    top:20px;
+    left:20px;
+    width:280px;
+    background:#222;
+    color:white;
+    padding:15px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.5);
+}
+
+h2{
+    text-align:center;
+    margin-top:0;
+}
+
+.item{
+    margin:8px 0;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<div id="painel">
+    <h2>Matheus Santos Silva</h2>
+
+    <div class="item">
+        <label><input type="checkbox"> esp linha
+       </label>
+    </div>
+
+    <div class="item">
+        <label><input type="checkbox"> vida infinita</label>
+    </div>
+
+    <div class="item">
+        <label><input type="checkbox"> fly</label>
+    </div>
+
+    <div class="item">
+        <label><input type="checkbox"> aimkill</label>
+    </div>
+
+    <div class="item">
+        <label><input type="checkbox"> aimbot</label>
+    </div>
+
+    <div class="item">
+        <label><input type="checkbox"> Rede Trip</label>
+    </div>
+
+    <div class="item">
+        <label><input type="checkbox"> Antena</label>
+    </div>
+
+    <button onclick="alert('Configurações aplicadas!')">
+        Aplicar
+    </button>
+</div>
+
+</body>
+</html>
